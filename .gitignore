@@ -6,12 +6,6 @@ __pycache__/
 venv/
 env/
 
-# Flask / база данных
-instance/
-*.db
-*.sqlite
-*.sqlite3
-
 # IDE
 .vscode/
 .idea/
